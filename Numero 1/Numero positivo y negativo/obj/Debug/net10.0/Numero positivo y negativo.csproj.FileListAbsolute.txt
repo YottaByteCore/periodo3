@@ -1,0 +1,14 @@
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\bin\Debug\net10.0\Numero positivo y negativo.exe
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\bin\Debug\net10.0\Numero positivo y negativo.deps.json
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\bin\Debug\net10.0\Numero positivo y negativo.runtimeconfig.json
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\bin\Debug\net10.0\Numero positivo y negativo.dll
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\bin\Debug\net10.0\Numero positivo y negativo.pdb
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\obj\Debug\net10.0\Numero positivo y negativo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\obj\Debug\net10.0\Numero positivo y negativo.AssemblyInfoInputs.cache
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\obj\Debug\net10.0\Numero positivo y negativo.AssemblyInfo.cs
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\obj\Debug\net10.0\Numero positivo y negativo.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\obj\Debug\net10.0\Numero positivo y negativo.dll
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\obj\Debug\net10.0\refint\Numero positivo y negativo.dll
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\obj\Debug\net10.0\Numero positivo y negativo.pdb
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\obj\Debug\net10.0\Numero positivo y negativo.genruntimeconfig.cache
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 1\Numero positivo y negativo\obj\Debug\net10.0\ref\Numero positivo y negativo.dll

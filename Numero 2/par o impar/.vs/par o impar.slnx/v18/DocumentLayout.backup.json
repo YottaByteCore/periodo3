@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\Desktop\\Modulo\\Programador\\Programacion\\C Shert\\Propio\\10-2-26\\Tarea 1\\Numero 2\\par o impar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{405AAF2A-3B22-4DCB-A72F-7747E41991F5}|par o impar\\par o impar.csproj|c:\\users\\pc\\desktop\\modulo\\programador\\programacion\\c shert\\propio\\10-2-26\\tarea 1\\numero 2\\par o impar\\par o impar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{405AAF2A-3B22-4DCB-A72F-7747E41991F5}|par o impar\\par o impar.csproj|solutionrelative:par o impar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\Modulo\\Programador\\Programacion\\C Shert\\Propio\\10-2-26\\Tarea 1\\Numero 2\\par o impar\\par o impar\\Program.cs",
+              "RelativeDocumentMoniker": "par o impar\\Program.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\Modulo\\Programador\\Programacion\\C Shert\\Propio\\10-2-26\\Tarea 1\\Numero 2\\par o impar\\par o impar\\Program.cs",
+              "RelativeToolTip": "par o impar\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T04:37:22.533Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

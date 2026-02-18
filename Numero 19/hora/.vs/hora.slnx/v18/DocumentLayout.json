@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\Desktop\\Modulo\\Programador\\Programacion\\C Shert\\Propio\\10-2-26\\Tarea 1\\Numero 19\\hora\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B32CBDFC-D076-4DD3-A96A-EEB01E84C8C6}|hora\\hora.csproj|c:\\users\\pc\\desktop\\modulo\\programador\\programacion\\c shert\\propio\\10-2-26\\tarea 1\\numero 19\\hora\\hora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B32CBDFC-D076-4DD3-A96A-EEB01E84C8C6}|hora\\hora.csproj|solutionrelative:hora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\Modulo\\Programador\\Programacion\\C Shert\\Propio\\10-2-26\\Tarea 1\\Numero 19\\hora\\hora\\Program.cs",
+              "RelativeDocumentMoniker": "hora\\Program.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\Modulo\\Programador\\Programacion\\C Shert\\Propio\\10-2-26\\Tarea 1\\Numero 19\\hora\\hora\\Program.cs",
+              "RelativeToolTip": "hora\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAqwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T19:32:39.867Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

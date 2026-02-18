@@ -1,0 +1,14 @@
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\bin\Debug\net10.0\mayor de edad.exe
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\bin\Debug\net10.0\mayor de edad.deps.json
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\bin\Debug\net10.0\mayor de edad.runtimeconfig.json
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\bin\Debug\net10.0\mayor de edad.dll
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\bin\Debug\net10.0\mayor de edad.pdb
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\obj\Debug\net10.0\mayor de edad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\obj\Debug\net10.0\mayor de edad.AssemblyInfoInputs.cache
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\obj\Debug\net10.0\mayor de edad.AssemblyInfo.cs
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\obj\Debug\net10.0\mayor de edad.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\obj\Debug\net10.0\mayor de edad.dll
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\obj\Debug\net10.0\refint\mayor de edad.dll
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\obj\Debug\net10.0\mayor de edad.pdb
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\obj\Debug\net10.0\mayor de edad.genruntimeconfig.cache
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 3\mayor de edad\mayor de edad\obj\Debug\net10.0\ref\mayor de edad.dll

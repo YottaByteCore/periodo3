@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\Desktop\\Modulo\\Programador\\Programacion\\C Shert\\Propio\\10-2-26\\Tarea 1\\Numero 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6D6D1A2-E8D8-DE03-7179-9637C27C3C0F}|Numero positivo y negativo\\Numero positivo y negativo.csproj|c:\\users\\pc\\desktop\\modulo\\programador\\programacion\\c shert\\propio\\10-2-26\\tarea 1\\numero 1\\numero positivo y negativo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6D6D1A2-E8D8-DE03-7179-9637C27C3C0F}|Numero positivo y negativo\\Numero positivo y negativo.csproj|solutionrelative:numero positivo y negativo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\Modulo\\Programador\\Programacion\\C Shert\\Propio\\10-2-26\\Tarea 1\\Numero 1\\Numero positivo y negativo\\Program.cs",
+              "RelativeDocumentMoniker": "Numero positivo y negativo\\Program.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\Modulo\\Programador\\Programacion\\C Shert\\Propio\\10-2-26\\Tarea 1\\Numero 1\\Numero positivo y negativo\\Program.cs",
+              "RelativeToolTip": "Numero positivo y negativo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T03:19:27.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

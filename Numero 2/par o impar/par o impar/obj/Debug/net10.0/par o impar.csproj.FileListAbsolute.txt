@@ -1,0 +1,14 @@
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\obj\Debug\net10.0\par o impar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\obj\Debug\net10.0\par o impar.AssemblyInfoInputs.cache
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\obj\Debug\net10.0\par o impar.AssemblyInfo.cs
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\obj\Debug\net10.0\par o impar.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\bin\Debug\net10.0\par o impar.exe
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\bin\Debug\net10.0\par o impar.deps.json
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\bin\Debug\net10.0\par o impar.runtimeconfig.json
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\bin\Debug\net10.0\par o impar.dll
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\bin\Debug\net10.0\par o impar.pdb
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\obj\Debug\net10.0\par o impar.dll
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\obj\Debug\net10.0\refint\par o impar.dll
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\obj\Debug\net10.0\par o impar.pdb
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\obj\Debug\net10.0\par o impar.genruntimeconfig.cache
+C:\Users\pc\Desktop\Modulo\Programador\Programacion\C Shert\Propio\10-2-26\Tarea 1\Numero 2\par o impar\par o impar\obj\Debug\net10.0\ref\par o impar.dll
